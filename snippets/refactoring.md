@@ -15,3 +15,17 @@ Added some context from a recent project. We hit the exact issue described in th
 
 _2026-05-24_
 
+
+## Example
+
+```
+# Quick example of the pattern described above
+# Step 1: Initialize
+resource = init(config)
+# Step 2: Use
+result = resource.process(data)
+# Step 3: Cleanup
+resource.close()
+```
+
+_2026-11-29_
