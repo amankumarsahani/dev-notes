@@ -1,3 +1,4 @@
+<!-- Last major revision: 2026-11-30 -->
 # bash - links
 
 ## Resources
