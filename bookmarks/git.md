@@ -23,3 +23,13 @@ _2026-03-11_
 | Learning curve | Steep | Gentle |
 
 _2026-07-23_
+
+## Comparison with tar
+
+| Aspect | This | tar |
+|--------|------|---|
+| Learning curve | Steep | Gentle |
+| Community | Large | Growing |
+| Setup complexity | Medium | Low |
+
+_2026-11-30_
