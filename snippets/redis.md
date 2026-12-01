@@ -27,3 +27,9 @@
 - Environment variables take precedence over config file
 
 _2026-09-26_
+
+## FAQ
+
+**Q: What are the security implications?**
+
+A: Tested up to ~10k concurrent connections. Beyond that, you need to shard or use a different approach.
