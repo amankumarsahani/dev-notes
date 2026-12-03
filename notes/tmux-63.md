@@ -28,3 +28,9 @@ _2026-09-30_
 ## Related
 
 - **bash**: Prerequisite knowledge for the advanced sections
+
+## FAQ
+
+**Q: What are the security implications?**
+
+A: Use this when you need the specific guarantees it provides. For simpler cases, the alternative is fine.
