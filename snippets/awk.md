@@ -1,3 +1,4 @@
+<!-- Last major revision: 2026-12-05 -->
 # awk deep dive
 
 Spent some time really understanding how awk works under the hood.
