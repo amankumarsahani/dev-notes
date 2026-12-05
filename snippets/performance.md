@@ -27,3 +27,13 @@
 - Environment variables take precedence over config file
 
 _2026-09-21_
+
+## Comparison with logging
+
+| Aspect | This | logging |
+|--------|------|-------|
+| Performance | High | Medium |
+| Setup complexity | Medium | Low |
+| Maturity | Stable | Evolving |
+
+_2026-12-05_
