@@ -1,35 +1,20 @@
 # redis
 
-```
-# redis config / example
-# -------------------------
-# Keeping this here because I always forget the syntax
+Useful redis patterns I picked up:
 
-# Basic configuration
-# setting_1 = "value"
-# setting_2 = true
-# setting_3 = 30  # seconds
+## Core principles
 
-# Advanced options (uncomment as needed)
-# pool_size = 10
-# timeout = 5000  # ms
-# retry_count = 3
-# retry_backoff = "exponential"
+- Keep the hot path simple - push complexity to the edges.
+- Convention over configuration reduces cognitive load.
 
-# Environment-specific overrides
-# Use ENV vars: REDIS_SETTING_1, REDIS_SETTING_2
-```
+## Applied to redis
 
-## Notes
+With redis, the boundary validation principle is especially important because invalid inputs can cascade through the entire pipeline before failing with a cryptic error three layers deep.
 
-- Default config is fine for development
-- Tighten timeouts and pool sizes for production
-- Environment variables take precedence over config file
+## Anti-patterns to avoid
 
-_2026-09-26_
+1. Don't cache redis results without a TTL
+2. Don't share redis connections across threads without pooling
+3. Don't log sensitive redis config values (seen this too many times)
 
-## FAQ
-
-**Q: What are the security implications?**
-
-A: Tested up to ~10k concurrent connections. Beyond that, you need to shard or use a different approach.
+_2026-06-09_
