@@ -22,3 +22,4 @@ The docker runtime uses a thread pool for I/O and a single thread for coordinati
 **Avoid when**: A simpler solution (like plain system-design) works fine. Don't add docker just because it's trendy.
 
 _2026-07-27_
+
