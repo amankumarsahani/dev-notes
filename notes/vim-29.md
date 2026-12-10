@@ -19,3 +19,9 @@ Had to explicitly set the option - can't rely on defaults.
 - Test under concurrent load, not just sequential
 
 _2026-11-22_
+
+## FAQ
+
+**Q: Is this production-ready?**
+
+A: Tested up to ~10k concurrent connections. Beyond that, you need to shard or use a different approach.
