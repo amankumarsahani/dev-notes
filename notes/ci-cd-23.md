@@ -24,3 +24,13 @@ _2026-07-05_
 ## Related
 
 - **zod**: Complementary tool - often used alongside this
+
+## Comparison with kubernetes
+
+| Aspect | This | kubernetes |
+|--------|------|----------|
+| Performance | High | Medium |
+| Learning curve | Steep | Gentle |
+| Setup complexity | Medium | Low |
+
+_2026-12-10_
