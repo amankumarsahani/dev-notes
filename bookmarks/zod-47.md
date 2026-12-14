@@ -14,3 +14,13 @@ Come back to this when working on the databases integration.
 > "Premature optimization is the root of all evil, but so is premature abstraction."
 
 _2026-06-18_
+
+## Comparison with jwt
+
+| Aspect | This | jwt |
+|--------|------|---|
+| Setup complexity | Medium | Low |
+| Performance | High | Medium |
+| Maturity | Stable | Evolving |
+
+_2026-12-14_
