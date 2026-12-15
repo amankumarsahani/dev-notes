@@ -15,3 +15,9 @@ Most edge cases can be handled with good abstractions. The key insight is that c
 Related: awk, ssl
 
 _2026-11-06_
+
+## FAQ
+
+**Q: When should I use this vs the alternative?**
+
+A: Use this when you need the specific guarantees it provides. For simpler cases, the alternative is fine.
