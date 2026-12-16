@@ -22,3 +22,7 @@ At its core, make uses a pipeline architecture. Data flows through stages, each 
 **Avoid when**: A simpler solution (like plain concurrency) works fine. Don't add make just because it's trendy.
 
 _2026-11-20_
+
+## Related
+
+- **consistency**: Uses a similar pattern - worth comparing approaches
