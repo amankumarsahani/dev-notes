@@ -16,7 +16,7 @@ The issue shows up when you combine jq with tailwind. Individually they work fin
 - monitoring
 
 ---
-_2026-06-06_
+_2026-12-18_
 
 
 ## FAQ
