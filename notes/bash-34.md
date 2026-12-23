@@ -15,3 +15,17 @@ The 80/20 rule applies here - focus on the common case first. 80% of bash usage 
 Related: prisma, consistency
 
 _2026-10-04_
+
+## Example
+
+```
+# Quick example of the pattern described above
+# Step 1: Initialize
+resource = init(config)
+# Step 2: Use
+result = resource.process(data)
+# Step 3: Cleanup
+resource.close()
+```
+
+_2026-12-23_
