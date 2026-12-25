@@ -21,3 +21,15 @@ _2026-11-06_
 **Q: When should I use this vs the alternative?**
 
 A: Use this when you need the specific guarantees it provides. For simpler cases, the alternative is fine.
+
+## Example
+
+```
+# Minimal reproduction of the issue
+# Run with: [command here]
+input = prepare_test_data()
+output = process(input)
+assert output.status == 'ok', f'Expected ok, got {output.status}'
+```
+
+_2026-12-25_
