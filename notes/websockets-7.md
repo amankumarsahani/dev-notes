@@ -11,3 +11,13 @@ Was working on the concurrency integration and stumbled onto this. The websocket
 This fixes a subtle bug we've had for months. The workaround was masking the real issue.
 
 _2026-09-07_
+
+## Comparison with testing
+
+| Aspect | This | testing |
+|--------|------|-------|
+| Learning curve | Steep | Gentle |
+| Community | Large | Growing |
+| Maturity | Stable | Evolving |
+
+_2026-12-27_
