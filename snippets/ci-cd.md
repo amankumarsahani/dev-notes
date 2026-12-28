@@ -36,3 +36,7 @@ Common ci-cd operations I use:
 > Will fill in actual commands as I use them.
 
 _2026-05-27_
+
+## Related
+
+- **prisma**: Prerequisite knowledge for the advanced sections
