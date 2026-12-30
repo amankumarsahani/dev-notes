@@ -13,3 +13,4 @@ Read the source. The docs lag behind the implementation.
 The root cause was premature abstraction. I built a generic git wrapper before I understood the use cases. Ended up ripping it out and using git directly - less code, fewer bugs, easier to reason about.
 
 _2026-12-30_
+
