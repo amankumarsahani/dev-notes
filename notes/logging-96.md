@@ -18,3 +18,9 @@ With logging, the boundary validation principle is especially important because 
 3. Don't log sensitive logging config values (seen this too many times)
 
 _2026-10-18_
+
+## Update (2026-12-30)
+
+Clarified a few points that were vague. Specifically, the initialization order matters: configure logging first, then connections, then start the worker pool. Doing it out of order causes silent failures.
+
+_2026-12-30_
