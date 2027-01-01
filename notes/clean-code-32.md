@@ -28,3 +28,7 @@ _Updated 2026-05-21_
 ## Related
 
 - **jwt**: Complementary tool - often used alongside this
+
+## Related
+
+- **zod**: Solves the same problem differently - tradeoffs worth understanding
