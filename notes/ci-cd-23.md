@@ -34,3 +34,13 @@ _2026-07-05_
 | Setup complexity | Medium | Low |
 
 _2026-12-10_
+
+## Comparison with nextjs
+
+| Aspect | This | nextjs |
+|--------|------|------|
+| Setup complexity | Medium | Low |
+| Learning curve | Steep | Gentle |
+| Community | Large | Growing |
+
+_2027-01-01_
